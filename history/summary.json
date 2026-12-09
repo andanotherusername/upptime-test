@@ -10,9 +10,9 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.94%",
-    "time": 160,
-    "timeDay": 81,
-    "timeWeek": 83,
+    "time": 159,
+    "timeDay": 54,
+    "timeWeek": 78,
     "timeMonth": 81,
     "timeYear": 102,
     "dailyMinutesDown": {
@@ -33,11 +33,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 197,
-    "timeDay": 66,
-    "timeWeek": 198,
-    "timeMonth": 167,
-    "timeYear": 177,
+    "time": 196,
+    "timeDay": 77,
+    "timeWeek": 173,
+    "timeMonth": 163,
+    "timeYear": 176,
     "dailyMinutesDown": {}
   },
   {
@@ -51,10 +51,10 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 480,
-    "timeDay": 97,
-    "timeWeek": 121,
-    "timeMonth": 112,
+    "time": 478,
+    "timeDay": 77,
+    "timeWeek": 111,
+    "timeMonth": 109,
     "timeYear": 134,
     "dailyMinutesDown": {}
   },
@@ -69,10 +69,10 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.99%",
-    "time": 867,
-    "timeDay": 542,
-    "timeWeek": 840,
-    "timeMonth": 774,
+    "time": 866,
+    "timeDay": 573,
+    "timeWeek": 847,
+    "timeMonth": 761,
     "timeYear": 856,
     "dailyMinutesDown": {
       "2026-01-23": 31,
@@ -85,18 +85,19 @@
     "icon": "https://icons.duckduckgo.com/ip3/openmovies.in.ico",
     "slug": "open-movies",
     "status": "down",
-    "uptime": "36.06%",
+    "uptime": "36.04%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
     "uptimeYear": "0.00%",
-    "time": 1271,
+    "time": 1256,
     "timeDay": 0,
     "timeWeek": 0,
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-08": 579,
+      "2026-12-09": 560,
+      "2026-12-08": 1440,
       "2026-12-07": 1440,
       "2026-12-06": 1440,
       "2026-12-05": 1440,
@@ -459,8 +460,7 @@
       "2025-12-13": 1440,
       "2025-12-12": 1440,
       "2025-12-11": 1440,
-      "2025-12-10": 1440,
-      "2025-12-09": 1440
+      "2025-12-10": 1440
     }
   },
   {
@@ -480,7 +480,8 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-08": 579,
+      "2026-12-09": 560,
+      "2026-12-08": 1440,
       "2026-12-07": 1440,
       "2026-12-06": 1440,
       "2026-12-05": 1440,
@@ -843,8 +844,7 @@
       "2025-12-13": 1440,
       "2025-12-12": 1440,
       "2025-12-11": 1440,
-      "2025-12-10": 1440,
-      "2025-12-09": 1440
+      "2025-12-10": 1440
     }
   }
 ]
